@@ -1,0 +1,15 @@
+services:
+  db_chinook_postgres:
+    image: postgres:16
+    container_name: chinook_postgres_db
+    environment:
+      POSTGRES_USER: chinook
+      POSTGRES_PASSWORD: chinook
+      POSTGRES_DB: chinook_db
+    ports:
+      - "5442:5432"
+    volumes:
+      - chinook-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  chinook-postgres-data:

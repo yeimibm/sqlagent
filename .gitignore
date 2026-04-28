@@ -1,0 +1,17 @@
+# --- PYTHON / BACKEND ---
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# --- NODE / FRONTEND ---
+node_modules/
+dist/
+.eslintcache
+
+# --- IDEs / SISTEMA ---
+.vscode/
+.DS_Store
+Thumbs.db
+
+.agent
